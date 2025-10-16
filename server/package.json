@@ -1,0 +1,12 @@
+{
+  "name": "animal-vision-server",
+  "version": "1.0.0",
+  "description": "Remote control for Animal Vision Adventure app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.17.1"
+  }
+}
